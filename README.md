@@ -842,3 +842,5 @@ The initial beta should demonstrate that the platform can:
 - Operate as a deployable application with documented setup and operational procedures.
 
 The long-term objective is to evolve this beta into a modular, commercially deployable document intelligence platform that can serve different customer requirements without requiring separate RAG infrastructure for each product offering.
+
+**Author- Jay Prakash Kumar**
